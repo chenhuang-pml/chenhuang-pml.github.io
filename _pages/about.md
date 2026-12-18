@@ -56,7 +56,7 @@ redirect_from:
 
 [1]. S. Chen, C.-X. Wang\*, **C. Huang\***, Q. Yang, X. Wu, Y. Chen, and E.-H. M. Aggoune, “Channel map-based channel estimation for near-field UM-MIMO with movable planar arrays,” ***IEEE J. Sel. Areas Commun.***, accepted for publication, 2026.
 
-[2]. **C. Huang**, T. Qi, C.-X. Wang\*, J. Li\*, X. Wu, and X. You, “WirelessValley-HCM: An HCM-based 6G wireless channel map dataset verified by channel measurements,” ***Sci. China Inf. Sci.***, accepted for publication, 2026, doi: 10.1360/s11432-026-5204-0.
+[2]. **C. Huang**, T. Qi, C.-X. Wang\*, J. Li\*, X. Wu, and X. You, “SEU-PML-HCM: An HCM-based 6G wireless channel map dataset verified by channel measurements,” ***Sci. China Inf. Sci.***, vol. 69, no. 12, Art. no. 227301, Dec. 2026, doi: 10.1007/s11432-026-5278-6.
 
 [3]. **C. Huang**, C.-X. Wang\*, J. Li\*, L. Bai, Z. Cui, M. Yang, B. Ai, X. Cheng, and A. Jamalipour, “AI-Driven 6G Pervasive Predictive Wireless Channel Modeling for IEEE P1944 Standardization: A Comprehensive Survey,” ***IEEE J. Sel. Top. Electromagn., Antennas Propag.***, vol. 2, pp. 255-275, 2026, Art no. JSTEAP-0002-Jan-2026, doi: 10.1109/JSTEAP.2026.3708808.
 
